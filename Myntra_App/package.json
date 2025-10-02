@@ -1,0 +1,19 @@
+{
+  "name": "myntra_app",
+  "version": "1.0.0",
+  "description": "Myntra clone project with React and Parcel",
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "start": "parcel index.html --open",
+    "build": "parcel build index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  }
+}

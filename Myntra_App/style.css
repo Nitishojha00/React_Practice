@@ -1,0 +1,67 @@
+/* ***************************  Header  ******************************** */
+body{
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    display: inline-block;
+}
+
+
+#opt1 , #opt2 , #header{
+    display: flex;
+}
+
+#header{
+    font-weight: bolder;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#logo{
+    margin-left: 3em;
+    margin-right: 3em;
+}
+
+#opt1{
+    gap: 1.5em;
+}
+
+ #opt2{
+    gap: 1.5em;
+    justify-content: center;
+    text-align: center;
+}
+
+#searchBar{
+    width: 35vw;
+    height: 6vh;
+    margin-left: 2em;
+    margin-right: 3em;
+    padding: 0.7em;
+    box-sizing: border-box;
+    background-color: rgb(219, 217, 217);
+    border-radius: 5px;
+}
+
+
+#searchBar > div{
+    display: inline-block;
+    margin-right: 2em;
+}
+
+
+#opt1 div{
+    padding: 0.8em;
+}
+
+#opt2{
+    padding: 0.7em;
+}
+    
+#bag{
+ margin-right: 2em;
+}
+
+#content{
+    margin-bottom: 15px;
+}

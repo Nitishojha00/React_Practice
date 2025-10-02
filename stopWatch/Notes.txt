@@ -1,0 +1,8 @@
+Okay bro samjho 
+
+const intervalRef = useRef(null); 
+iski value ko acces krne ke keliya intervalRef.current se access kr skta hai
+
+setInterval(()=>{},)
+ko stop krne ke liya uska reference store krna padega
+clearInterval(intervalRef.current); krna padta hai
